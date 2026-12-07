@@ -1,0 +1,7 @@
+2026-12-03
+- `Dental_018` 초기 저장소 구조(표준 4폴더 체계 포함) 및 CBCT 3D 교정 계측 핵심 엔진 구현 완료 (`src/transverse.py`, `src/cephalometry_3d.py`, `src/viz_transverse.py`, `src/cli.py`).
+- `Dental_017`의 `TotalSegmentator` (`--task teeth`) 3D 라벨 볼륨(`fdi16/26/36/46`, `upper_jawbone`, `lower_jawbone`)에서 Yonsei CR 폭경, Penn 기저골 폭경, 구치부 협설 경사도(°)를 직접 산출하고 관상단면 QA 이미지를 렌더링하는 파이프라인 구축.
+- 합성 3D 라벨 볼륨 및 3D 세팔로 랜드마크 단위 테스트(`tests/test_ortho_metrics.py`) 작성 완료.
+- 다음 인계 사항:
+  - 실제 익명화 CBCT(`CBCT_anon_01`) 실측 검증 및 교정 진단 PPT Ground Truth 수치 대조.
+  - 전체 FOV CBCT 3D 두개저 랜드마크(`S`, `N`, `Po`, `Or`, `Go`, `Me`, `A`, `B`) 자동 검출 모듈 연동.
